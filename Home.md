@@ -74,10 +74,15 @@ Kein Empfang
 Ein Problem (z.B. nach einem Stromausfall) kann sein, dass die rsu.conf-Datei auf dem Empfänger "zurückgesetzt" wurde.
 
 Projektpartner:
-FixMyCity
-Radbahn
-<img width="376" alt="FixMyCity" src="https://user-images.githubusercontent.com/107621070/174059121-7e2bda84-c471-4577-b820-f37d41d25fdf.png">
+FixMyCity <img width="376" alt="FixMyCity" src="https://user-images.githubusercontent.com/107621070/174059121-7e2bda84-c471-4577-b820-f37d41d25fdf.png">
+
+Radbahn <img width="66" alt="Screenshot 2022-06-16 at 13 20 27" src="https://user-images.githubusercontent.com/107621070/174059287-f7ba5345-3512-4e2c-8be9-8e3d6cdb2fae.png">
+
 
 Berliner Hochschule für Technik Berlin (BHT) (Gehäuse)
-BVG
+<img width="314" alt="Screenshot 2022-06-16 at 13 20 53" src="https://user-images.githubusercontent.com/107621070/174059365-017cfee6-2af3-40f6-8856-b893fc73f9e2.png">
+
+
+BVG <img width="134" alt="Screenshot 2022-06-16 at 13 21 19" src="https://user-images.githubusercontent.com/107621070/174059430-89a974ac-ae06-49aa-b608-77bb1a15b334.png">
+
 
