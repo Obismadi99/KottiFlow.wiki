@@ -10,11 +10,9 @@ Komponenten
 
 KottiFlow
 
-Die wohl offensichtlichste Komponente zur Anzeige des Ampelstatus. Eine genaue Beschreibung der Komponenten und die Dokumentation zum Nachbauen befindet sich [hier](https://github.com/bCyberGmbH/leezenflow-doku/blob/main/case.md).
-
 RSU (Road Side Unit)
 
-Für den Prototyp haben wir mit einem Gerät von Swarco gearbeitet. Die RSU wird in der Regel für die "Vehicle-to-everything" Kommunikation eingesetzt. Zum Beispiel kann damit die Ampelphase an (dafür ausgerüstete) Autos übertragen werden. Für das Projekt Leezenflow verwenden wir 2 RSU Geräte. Einen Sender mit Kabelverbindung zum Ampelsteuergerät und einen Empfänger am Leezenflow. Eine RSU kann mit einem LAN-Kabel betrieben werden, da diese per Power-over-Ethernet (PoE) mit Strom versorgt wird.
+Für den Prototyp haben wir mit einem Gerät von Swarco gearbeitet. Die RSU wird in der Regel für die "Vehicle-to-everything" Kommunikation eingesetzt. Zum Beispiel kann damit die Ampelphase an (dafür ausgerüstete) Autos übertragen werden. Für das Projekt KottiFlow verwenden wir 2 RSU Geräte. Einen Sender mit Kabelverbindung zum Ampelsteuergerät und einen Empfänger am KottiFlow. Eine RSU kann mit einem LAN-Kabel betrieben werden, da diese per Power-over-Ethernet (PoE) mit Strom versorgt wird.
 
 Ampelsteuergerät
 
@@ -22,7 +20,7 @@ Dem Steuergerät der Ampel wurde ein spezielles Prognose-Modul (Software) hinzug
 
 Fahrrad-Ampel
 
-An der Ampel selbst ist keinerlei Änderung nötig. Diese wird weiterhin vom Ampelsteuergerät geregelt. Leezenflow hat keinen Rückkanal und dient nur der Visualisierung der Schaltzeiten dieser Ampel.
+An der Ampel selbst ist keinerlei Änderung nötig. Diese wird weiterhin vom Ampelsteuergerät geregelt. KottiFlow hat keinen Rückkanal und dient nur der Visualisierung der Schaltzeiten dieser Ampel.
 
 
 
@@ -35,27 +33,27 @@ In diesem Dokument finden sich hilfreiche Tipps für den Umgang mit Problemen im
 
 WiFi Zugriff am Gerät
 
-Leezenflow verbindet sich zu einem vordefiniertem Wartungs-Netzwerk. Dieses kann man z.B. per Handy Hotspot oder geteilter Verbindung vom Laptop erstellen. Nutzt man die richtigen Zugangsdaten (SSID und Passwort) sollte sich Leezenflow nach einer kurzen Zeit automatisch verbinden. Es ist der bCyber SSH "Wartungskey" hinterlegt. Man kann also z.B. mit ssh -i .ssh/bcyber pi@LEEZENFLOWIP eine Verbindung herstellen. Ansprechpartner für Zugangsdaten ist [bCyber](https://www.bcyber.de/).
+KottiFlow verbindet sich zu einem vordefiniertem Wartungs-Netzwerk. Dieses kann man z.B. per Handy Hotspot oder geteilter Verbindung vom Laptop erstellen. Nutzt man die richtigen Zugangsdaten (SSID und Passwort) sollte sich KottiFlow nach einer kurzen Zeit automatisch verbinden. Es ist der bCyber SSH "Wartungskey" hinterlegt.
 
-Leezenflow Service
+KottiFlow Service
 
 Der Python Code läuft als system.d Service und kann mit den folgenden Befehlen gesteuert werden:
 
-Leezenflow stoppen: sudo service leezenflow stop
-Leezenflow starten: sudo service leezenflow start
-Leezenflow neustarten: sudo service leezenflow restart
-Leezenflow Status: sudo service leezenflow status
+KottiFlow stoppen: sudo service kottiflow stop
+KottiFlow starten: sudo service kottiflow start
+KottiFlow neustarten: sudo service kottiflow restart
+KottiFlow Status: sudo service kottiflow status
 
-Außerdem kann die Ausgabe vom Log mit: journalctl -u leezenflow angezeigt werden. Mit journalctl -u leezenflow -f bleibt die Ausgabe offen und streamt alle neuen Logs.
+Außerdem kann die Ausgabe vom Log mit: journalctl -u kottiflow angezeigt werden. Mit journalctl -u kottiflow -f bleibt die Ausgabe offen und streamt alle neuen Logs.
 
-Leezenflow Zeitplan
+KottiFlow Zeitplan
 
-Mit dem Programm at kann man Leezenflow Zeitgesteuert an und ausschalten. Das Vorgehen dabei ist wie folgt:
+Mit dem Programm at kann man KottiFlow Zeitgesteuert an und ausschalten. Das Vorgehen dabei ist wie folgt:
 
 Als Root User (sudo su)
 at -M 12:00 30.06.2021 eingeben. Der Flag -M verhindert, dass bei der Ausführung versucht wird eine E-Mail zu senden! Also benutzen!
 
-Dann bekommt man eine Eingabeaufforderung, erkennbar an dem at> im Promt. Hier kann nun der Befehl, z.B. service leezenflow stop, eingegeben werden, diesen mit Enter bestätigen und dann mit Strg + d den Prompt beenden. Danach erscheint eine Bestätigung wie job JOBNUMMER JOBDATUM als Bestätigung, dass der Befehl geklappt hat.
+Dann bekommt man eine Eingabeaufforderung, erkennbar an dem at> im Promt. Hier kann nun der Befehl, z.B. service KottiFlow stop, eingegeben werden, diesen mit Enter bestätigen und dann mit Strg + d den Prompt beenden. Danach erscheint eine Bestätigung wie job JOBNUMMER JOBDATUM als Bestätigung, dass der Befehl geklappt hat.
 
 Mit atq kann man sich eingerichtete Jobs anschauen.
 
