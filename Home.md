@@ -75,6 +75,7 @@ Ein Problem (z.B. nach einem Stromausfall) kann sein, dass die rsu.conf-Datei au
 
 Projektpartner:
 
+<img width="70" height="70" alt="Screenshot 2022-06-16 at 13 30 30" src="https://user-images.githubusercontent.com/107621070/174060790-d9e71d79-9389-4c0c-9272-6a89a32dda01.png">
 
 <img width="70" height="70" alt="Screenshot 2022-06-16 at 13 23 11" src="https://user-images.githubusercontent.com/107621070/174059941-b43acfea-c277-42dd-ae67-764d6a949d9a.png">
 
