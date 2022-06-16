@@ -74,11 +74,13 @@ Kein Empfang
 Ein Problem (z.B. nach einem Stromausfall) kann sein, dass die rsu.conf-Datei auf dem Empfänger "zurückgesetzt" wurde.
 
 Projektpartner:
-FixMyCity <img width="60" alt="FixMyCity" src="https://user-images.githubusercontent.com/107621070/174059121-7e2bda84-c471-4577-b820-f37d41d25fdf.png">
 
-Radbahn <img width="60" alt="Screenshot 2022-06-16 at 13 20 27" src="https://user-images.githubusercontent.com/107621070/174059287-f7ba5345-3512-4e2c-8be9-8e3d6cdb2fae.png">
+<img width="60" alt="FixMyCity" src="https://user-images.githubusercontent.com/107621070/174059121-7e2bda84-c471-4577-b820-f37d41d25fdf.png">
 
-Berliner Hochschule für Technik Berlin (BHT) (Gehäuse) <img width="70" alt="Screenshot 2022-06-16 at 13 23 11" src="https://user-images.githubusercontent.com/107621070/174059941-b43acfea-c277-42dd-ae67-764d6a949d9a.png">
+<img width="70" alt="Screenshot 2022-06-16 at 13 23 11" src="https://user-images.githubusercontent.com/107621070/174059941-b43acfea-c277-42dd-ae67-764d6a949d9a.png">
+
+<img width="70" alt="Screenshot 2022-06-16 at 13 26 25" src="https://user-images.githubusercontent.com/107621070/174060174-20fd3c63-226b-4c4f-8b97-9829dcd3c571.png">
+
 
 <img width="60" alt="Screenshot 2022-06-16 at 13 21 19" src="https://user-images.githubusercontent.com/107621070/174059430-89a974ac-ae06-49aa-b608-77bb1a15b334.png">
 
