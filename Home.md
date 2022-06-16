@@ -81,6 +81,8 @@ Projektpartner:
 
 <img height="70" alt="Screenshot 2022-06-16 at 13 27 14" src="https://user-images.githubusercontent.com/107621070/174060289-97034880-98d3-45f0-a3d2-32935a4fa7de.png">
 
-<img width="60" height="70"  alt="Screenshot 2022-06-16 at 13 21 19" src="https://user-images.githubusercontent.com/107621070/174059430-89a974ac-ae06-49aa-b608-77bb1a15b334.png">
+<img width="70" height="70" alt="Screenshot 2022-06-16 at 13 31 59" src="https://user-images.githubusercontent.com/107621070/174060993-bcc7e749-0de9-486d-b3cb-b15c1ab6a82e.png">
+
+[<img width="70" height="70" alt="Screenshot 2022-06-16 at 13 31 59" src="https://user-images.githubusercontent.com/107621070/174060993-bcc7e749-0de9-486d-b3cb-b15c1ab6a82e.png">](https://www.bvg.de/de)
 
 
