@@ -1,4 +1,5 @@
-KottiFlow ist ein Grüne-Welle-Assistent] für Fahrräder. Er visualisiert die Restzeit der aktuellen Ampelphase und unterstützt dabei das richtige Tempo zu finden, um bei Grün über die nächste Ampel zu fahren.
+KottiFlow ist ein Grüne-Welle-Assistent für Fahrräder. Das Ziel ist eine Unterstützung der Fahrradfahrer durch
+Er visualisiert die Restzeit der aktuellen Ampelphase und unterstützt dabei das richtige Tempo zu finden, um bei Grün über die nächste Ampel zu fahren.
 
 
 <img width="737" alt="KottiFlow" src="https://user-images.githubusercontent.com/107621070/174057782-e810d8c9-3013-4d28-882b-a8c0e18f9d2b.png">
@@ -72,22 +73,11 @@ Kein Empfang
 
 Ein Problem (z.B. nach einem Stromausfall) kann sein, dass die rsu.conf-Datei auf dem Empfänger "zurückgesetzt" wurde.
 
-Dazu empfiehlt sich folgendes Vorgehen:
+Projektpartner:
+FixMyCity
+Radbahn
+<img width="376" alt="FixMyCity" src="https://user-images.githubusercontent.com/107621070/174059121-7e2bda84-c471-4577-b820-f37d41d25fdf.png">
 
-# ip adresse an die IP von Leezenflow anpassen, ist abhängig vom eigenen Hotspot
-ssh -L 8000:127.0.0.1:8000 pi@192.168.2.2
-# vom PI aus Verbindung zur RSU herstellen und den Port fürs Webinterface weiterleiten
-ssh -L 8000:127.0.0.1:443 user@10.12.6.112
-# prüfen ob rsu.conf eine Größe von 0 hat
-ls -lah /opt/knopflerfish/osgi/lib/
-# Richtige rsu.conf kopieren
-cp /home/user/rsu.conf /opt/knopflerfish/osgi/lib/
-# zum Aktivieren der neuen Konfiguration einmal die RSU neustarten mit:
-sudo reboot now
-# dann wieder verbinden
-ssh -L 8000:127.0.0.1:443 user@10.12.6.112
-nun im Browser https://127.0.0.1:8000/ aufrufen. Wichtig: Man muss https nutzen und dem Browser erlauben, das selbstsignierte Zertifikat zu nutzen. Brave/Chrome machen dort manchmal Probleme. Mit Firefox kann man in der "Fehleranzeige" das Zertifikat aktzeptieren.
+Berliner Hochschule für Technik Berlin (BHT) (Gehäuse)
+BVG
 
-Status vom swarco Service anzeigen: systemctl status swarco
-
-Logs vom Swarco Service anzeigen: journalctl -u swarco -f
