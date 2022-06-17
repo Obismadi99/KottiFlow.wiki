@@ -6,7 +6,7 @@ Er visualisiert die Restzeit der aktuellen Ampelphase und unterstützt dabei das
 
 Dieses Dokument dient primär der technischen Dokumentation.
 
-Komponenten
+## # Komponenten
 
 KottiFlow
 
