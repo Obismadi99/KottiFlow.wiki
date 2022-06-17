@@ -6,7 +6,12 @@ Er visualisiert die Restzeit der aktuellen Ampelphase und unterstützt dabei das
 
 Dieses Dokument dient primär der technischen Dokumentation.
 
-## # Komponenten
+##  Komponenten
+Die für dieses Projekt benötigte Hardwarekomponenten werden hier aufgelistet:
+* 3x Raspberry Pi 3
+* 3x LED Matrizen
+* 3x Adruino-Board
+
 
 KottiFlow
 
