@@ -25,6 +25,10 @@ Beispielhafte Hardware, die für eine prototypische Realisierung erforderlich is
 * Keystone/Anschlussbuchse 8x (https://www.mindfactory.de/product_info.php/Digitus-Keystone-Modul-fuer-RJ45-nschluss--DN-93615-_937437.html)
 * Lichtsensor digital 2x (https://www.reichelt.de/de/de/entwicklerboards-digitaler-lichtsensor-bh1750-debo-bh-1750-p224217.html?PROVID=2788&&r=1)
 
+***
+
+Realisierung der Netzwerkes
+
 
 
 
