@@ -1,11 +1,7 @@
-1.Mit Datenblättern der Bauteile vertraut machen 
+* Arduino Pinmapping
+* Raspberry Pi 3
+ * 32x32 LED Powermatrix (https://www.digikey.de/de/products/detail/adafruit-industries-llc/2026/7035028)
+ * 64x32 LED Powermatrix (https://www.digikey.de/de/products/detail/adafruit-industries-llc/2277/7035035)
 
-2.Verlöten der Heads
-
-3.Zusammenbau der Hardware 
-
-4.Test 
-
-5.Recherche nach alternativen Bauteilen 
 
 6.Was machen die rasp Heads? Blockschaltbild
