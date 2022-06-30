@@ -1,4 +1,5 @@
 Dokumentation + Koordination: 
+
 1.Welche Kontakte zu Externen werden gebraucht
 
 2.wie soll Code abgelegt werden, kommentiert werden? 
