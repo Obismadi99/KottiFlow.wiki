@@ -12,13 +12,18 @@ Die für dieses Projekt benötigte Hardwarekomponenten werden hier aufgelistet:
 * 3x LED Matrizen
 * 3x Adruino-Board
 
-<img width="561" alt="Screenshot 2022-06-20 at 10 18 53" src="https://user-images.githubusercontent.com/107621070/174557306-728b0939-9bce-4b13-a20e-831957320059.png">
 
 Die Raspberry Pi-Platinen sind für die Übertragung und den Empfang des Ampelsignals untereinander gedacht. Die Adruino-Platinen werden als Schnittstelle zwischen den LED-Matrizen und den Raspberry Pi-Platinen auf den Raspberry Pi montiert. Die Stromversorgung muss noch mit den Projektpartnern abgestimmt werden. 
 Hier kann man das Blockdiagramm finden, das die verschiedenen Module verbindet:
 
+<img width="561" alt="Screenshot 2022-06-20 at 10 18 53" src="https://user-images.githubusercontent.com/107621070/174557306-728b0939-9bce-4b13-a20e-831957320059.png">
 
-KottiFlow
+
+## Implementation
+Was die Implementierung betrifft, so werden die Adruino-Platinen auf die Raspberry Pi-Platinen gelötet, was die Kommunikation zwischen den Pi's und den LED-Matrizen ermöglicht. Über das Kommunikationskonzept und die Funktionalität muss noch entschieden werden, aber durch die Verwendung der GPIO-Pins wird es relativ einfach sein, einen Kommunikationskanal zwischen den Pi's herzustellen. Sobald die Kommunikation hergestellt ist, kann man berechnen, wie viel Zeit verbleibt, bis die Ampel grün oder rot wird, und die entsprechende Animation auf den LED-Displays anzeigen. 
+Das Grafikteam hat sich verschiedene Modelle für die Animationen ausgedacht, die auf den LED-Anzeigen dargestellt werden sollen. Hier sind die drei Modelle: 
+
+
 
 RSU (Road Side Unit)
 
