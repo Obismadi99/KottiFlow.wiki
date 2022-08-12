@@ -1,9 +1,10 @@
 KottiFlow ist ein Grüne-Welle-Assistent für Fahrräder. Das Ziel ist eine Unterstützung der Fahrradfahrer durch Anzeigen der Ampelphase, damit das Fahrtempo vom Fahrradfahrer angepasst werden kann.
 
-In der folgenden Karte kann man sehen, wo die Ampeln installiert werden.
+KottiFlow ist ein Projekt, das darauf abzielt, Fahrradfahrern in der Nähe des U-Bahnhofs Kottbusser Tor in Berlin Informationen über die Fahrradampeln zur Verfügung zu stellen. Dazu werden LED-Bildschirme installiert, die Informationen von den Fahrradampeln empfangen und Animationen anzeigen, die darauf hinweisen, dass die Radfahrer schneller fahren sollten, um die grüne Ampel zu erwischen, oder dass sie langsamer fahren sollten, da sie nicht genug Zeit haben, um eine grüne Ampel zu erwischen.
+Hier sieht man einen Ausschnitt der Karte und die Stellen, an denen diese LED-Bildschirme angebracht werden sollen:
+
 <img width="737" alt="KottiFlow" src="https://user-images.githubusercontent.com/107621070/174057782-e810d8c9-3013-4d28-882b-a8c0e18f9d2b.png">
 
-Dieses Dokument dient primär der technischen Dokumentation.
 
 ##  Komponenten
 Die für dieses Projekt benötigte Hardwarekomponenten werden hier aufgelistet:
@@ -13,6 +14,8 @@ Die für dieses Projekt benötigte Hardwarekomponenten werden hier aufgelistet:
 
 <img width="561" alt="Screenshot 2022-06-20 at 10 18 53" src="https://user-images.githubusercontent.com/107621070/174557306-728b0939-9bce-4b13-a20e-831957320059.png">
 
+Die Raspberry Pi-Platinen sind für die Übertragung und den Empfang des Ampelsignals untereinander gedacht. Die Adruino-Platinen werden als Schnittstelle zwischen den LED-Matrizen und den Raspberry Pi-Platinen auf den Raspberry Pi montiert. Die Stromversorgung muss noch mit den Projektpartnern abgestimmt werden. 
+Hier kann man das Blockdiagramm finden, das die verschiedenen Module verbindet:
 
 
 KottiFlow
