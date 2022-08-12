@@ -1,10 +1,11 @@
+# Einleitung 
 KottiFlow ist ein Projekt, das darauf abzielt, Fahrradfahrern in der Nähe des U-Bahnhofs Kottbusser Tor in Berlin Informationen über die Fahrradampeln zur Verfügung zu stellen. Dazu werden LED-Bildschirme installiert, die Informationen von den Fahrradampeln empfangen und Animationen anzeigen, die darauf hinweisen, dass die Radfahrer schneller fahren sollten, um die grüne Ampel zu erwischen, oder dass sie langsamer fahren sollten, da sie nicht genug Zeit haben, um eine grüne Ampel zu erwischen.<br/>
 Hier sieht man einen Ausschnitt der Karte und die Stellen, an denen diese LED-Bildschirme angebracht werden sollen:
 
 <img width="737" alt="KottiFlow" src="https://user-images.githubusercontent.com/107621070/174057782-e810d8c9-3013-4d28-882b-a8c0e18f9d2b.png">
 
 
-##  Komponenten
+#  Komponenten
 Die für dieses Projekt benötigte Hardwarekomponenten werden hier aufgelistet:
 * 3x Raspberry Pi 3
 * 32x32 LED Powermatrix
@@ -18,7 +19,7 @@ Hier kann man das Blockdiagramm finden, das die verschiedenen Module verbindet:
 <img width="561" alt="Screenshot 2022-06-20 at 10 18 53" src="https://user-images.githubusercontent.com/107621070/174557306-728b0939-9bce-4b13-a20e-831957320059.png">
 
 
-## Implementation
+# Implementation
 Was die Implementierung betrifft, so werden die Adruino-Platinen auf die Raspberry Pi-Platinen gelötet, was die Kommunikation zwischen den Pi's und den LED-Matrizen ermöglicht. Über das Kommunikationskonzept und die Funktionalität muss noch entschieden werden, aber durch die Verwendung der GPIO-Pins wird es relativ einfach sein, einen Kommunikationskanal zwischen den Pi's herzustellen. Sobald die Kommunikation hergestellt ist, kann man berechnen, wie viel Zeit verbleibt, bis die Ampel grün oder rot wird, und die entsprechende Animation auf den LED-Displays anzeigen. 
 Das Grafikteam hat sich verschiedene Modelle für die Animationen ausgedacht, die auf den LED-Anzeigen dargestellt werden sollen.<br/>
 Hier sind die drei Modelle: <br/> <br/>
@@ -26,7 +27,7 @@ Hier sind die drei Modelle: <br/> <br/>
 <br/>
 Weitere Informationen über die Gestaltung der Animationen sind in der Rubrik Grafik & Design zu finden.
 
-Projektpartner: <br>
+# Projektpartner: <br>
 Für die Durchführung dieses Projekts hat die TU Berlin mit mehreren Einrichtungen zusammengearbeitet, um diese Aufgabe zu erfüllen:
 
 
