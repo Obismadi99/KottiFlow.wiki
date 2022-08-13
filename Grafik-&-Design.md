@@ -3,6 +3,8 @@ In diesem Abschnitt werden die verschiedenen Modelle für das Animationsdesign b
 
 ### Model 1: Pfeile
 
+Während die Hauptampel grün ist, werden grüne Pfeile angezeigt, die nach oben gehen, um Bewegung zu haben und den Radfahrern anzuzeigen, dass sie fahren können. Etwa zehn Sekunden bevor die Hauptampel auf Rot schaltet, werden die grünen Pfeile durch rote Pfeile ersetzt. Diese bleiben statisch, während die Ampel auf Rot schaltet. Die Kombination aus Farbe + Bewegung (oder keine Bewegung) macht die Ampel klar und verständlich. Einige Sekunden bevor die Hauptampel grün wird (wenn sie z. B. orange ist), werden die roten Pfeile durch grüne Pfeile ersetzt und die Bewegung setzt wieder ein.
+
 <img width="535" alt="Capture d’écran 2022-06-16 à 2 23 25 PM" src="https://user-images.githubusercontent.com/56971914/174068928-059c67d2-e49e-40b4-8c5e-6472785d5f24.png">
 
 
