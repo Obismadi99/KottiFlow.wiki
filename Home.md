@@ -1,4 +1,4 @@
-# Einleitung 
+# Einleitung
 KottiFlow ist ein Projekt, das darauf abzielt, Fahrradfahrern in der Nähe des U-Bahnhofs Kottbusser Tor in Berlin Informationen über die Fahrradampeln zur Verfügung zu stellen. Dazu werden LED-Bildschirme installiert, die Informationen von den Fahrradampeln empfangen und Animationen anzeigen, die darauf hinweisen, dass die Radfahrer schneller fahren sollten, um die grüne Ampel zu erwischen, oder dass sie langsamer fahren sollten, da sie nicht genug Zeit haben, um eine grüne Ampel zu erwischen.<br/>
 Hier sieht man einen Ausschnitt der Karte und die Stellen, an denen diese LED-Bildschirme angebracht werden sollen:
 
@@ -34,3 +34,5 @@ Für die Durchführung dieses Projekts hat die TU Berlin mit mehreren Einrichtun
 [<img width="70" height="120 120" alt="Screenshot 2022-06-16 at 13 30 30" src="https://user-images.githubusercontent.com/107621070/174060790-d9e71d79-9389-4c0c-9272-6a89a32dda01.png">](https://www.fixmycity.de)    [<img width="70" height="120" alt="Screenshot 2022-06-16 at 13 23 11" src="https://user-images.githubusercontent.com/107621070/174059941-b43acfea-c277-42dd-ae67-764d6a949d9a.png">](https://radbahn.berlin/de)    [<img width="120" height="120" alt="Screenshot 2022-06-16 at 13 27 14" src="https://user-images.githubusercontent.com/107621070/174060289-97034880-98d3-45f0-a3d2-32935a4fa7de.png">](https://www.bht-berlin.de)        [<img width="90" height="120" alt="Screenshot 2022-06-16 at 13 31 59" src="https://user-images.githubusercontent.com/107621070/174060993-bcc7e749-0de9-486d-b3cb-b15c1ab6a82e.png">](https://www.bvg.de/de)
 
 
+<br><br><br>
+Obiedah Smadi
