@@ -8,7 +8,7 @@ Hier sieht man einen Ausschnitt der Karte und die Stellen, an denen diese LED-Bi
 #  Komponenten
 Die für dieses Projekt benötigte Hardwarekomponenten werden hier aufgelistet:
 * 3x Raspberry Pi 3
-* 32x32 LED Powermatrix
+* 2x 32x32 LED Powermatrix
 * 64x32 LED Powermatrix
 * 3x Adruino-Board
 
