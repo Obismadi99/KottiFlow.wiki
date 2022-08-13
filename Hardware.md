@@ -39,5 +39,4 @@ Das 5V Kabel in die HAT stecken. Dadurch wird die grüne LED eingeschaltet, aber
 
 
 <br><br><br>
-Nam <br>
 Obi
