@@ -1,4 +1,4 @@
-In diesem Abschnitt werden die verschiedenen Modelle für das Animationsdesign beschrieben
+In diesem Abschnitt werden die verschiedenen Modelle für das Animationsdesign beschrieben.
 
 
 ### Model 1: Pfeile
