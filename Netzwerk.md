@@ -32,6 +32,7 @@ Beispielhafte Hardware, die für eine prototypische Realisierung erforderlich is
 ## Realisierung der Netzwerkes
 
 Hardwareseitig:
+
 Ziel des Netzwerkes ist es eine kabelgebundene Verbindung zwischen allen Mitgliedern unter Verwendung von mindestens Fast Ethernet (entsprechend IEEE 802.3u) zu realisieren, sodass IP-Verbindungen zur Kommunikation verwendet werden können.
 Die Auswahl der Hardware sorgt dafür, dass ein Großteil der Komponenten Plug and Play sind und nur des gewünschten Verwendungszweckes entsprechende geringfüge Konfigurationen vorgenommen werden müssen. Die Basis stellt dabei der TP-Link TL-WR902AC dar, welcher Internet über Mobilfunk bereitstellen und als DHCP-Server, lokaler DNS-Server sowie Router fungieren kann.
 Die Konfiguration verläuft dabei über z.B. die Weboberfläche, welche über das werksseitige WLAN-Netz erreicht werden kann. Hierbei soll der Router nach Bedarf im Router Modus konfiguriert werden, sodass das Netzwerk entsprechend den Bedürfnissen (z.B. Konfiguration der WLAN-Verbindung, des DNS-Servers, des DHCP-Servers etc.) erzeugt wird. Ist für das Netzwerk ebenfalls eine Verbindung zum Internet über Mobilfunk gewünscht, so wird ein 3G/4G USB Modem benötigt (unter der Hardwareliste das E3372h-320 als kompatibles Beispiel, siehe https://consumer.huawei.com/de/support/smart-home/e3372/ für weitere Informationen). Nachdem das Modem mit einer SIM-Karte ausgestattet und angeschlossen wurde, kann die Internetverbindung über die Weboberfläche konfiguriert werden.
@@ -42,10 +43,15 @@ Zur Konfektionierung der Kabel sind die Spezifikationen der jeweiligen Abschluss
 Nachdem nun das eigentliche Netzwerk aufgebaut ist und alle Stationen mittels IP kommunizieren können, gilt es die Verbindung zwischen Raspberry Pi und Fahrradampel bzw. normaler Ampel herzustellen. Bezüglich der Fahrradampel sei dabei auf den Hardwarebereich des Projektes verwiesen (https://github.com/Obismadi99/KottiFlow/wiki/Hardware). Um eine Verbindung zwischen Raspberry Pi 0 und der Ampel herstellen, existieren einige Möglichkeiten. Die eleganteste wäre dabei von dem Betreiber Zugang zu den Steuersignalen und Schnittstellen der Ampel zu erhalten, sodass die Beziehung des Signals mittels eines ADC Moduls für den Raspberry Pi vorgenommen werden kann und die Auswertung softwareseitig erfolgt. Sollte dies nicht realisierbar sein, kann eine Erkennung der Ampelphasen zum Beispiel über mehrere Lichtsensoren erfolgen, welche den derzeitigen Zustand übermitteln. Hierbei muss zur Vorhersage jedoch mit prädiktiven Algorithmen gearbeitet werden, sodass sich der softwareseitige Aufwand erhöht.
 
 Softwareseitig:
+
 Die Realisierung des Netzwerkes mittels Ethernet bietet den Vorteil, dass sämtliche IP basierten Dienste zur Kommunikation und Auswertung bzw. Datensammlung verwendet werden können. Ebenfalls kann über Remote Sessions (z.B. vor Ort mittels WLAN oder über Internet mittels VPN) auf die einzelnen Stationen zugegriffen werde, sodass ein einfacher Zugriff sowie Änderung nachträglich möglich sind. 
 Um die Informationen der derzeitigen und künftigen Ampelphasen von dem Raspberry Pi 0 an die anderen Stationen (inklusive Fahrradampeln) zu übertragen lassen sich mehrere Möglichkeiten finden. Ein einfaches Beispiel wäre die Verwendung einer Server Client Verbindung. Hierbei könnte der Raspberry Pi 0 die Informationen auf einem Webserver bereitstellen und aktualisieren, sodass diese für die anderen Stationen per Pull beziehbar sind. Ebenfalls könnte ein System auf Broadcast bzw. Multicast basierendes System realisiert werden, welches den voraussichtlichen Overhead minimiert und weniger Ressourcen bedarf.
 Neben diesen Beispielen können entsprechend den persönlichen Bedürfnissen sämtliche IP basierten Protokolle oder Systeme zum Austausch eingesetzt werden.
+
+
 Stromversorgung:
+
+
 Um eine Stromversorgung aller Netzwerkkomponenten sowie der LED-Matrizen zu realisieren, bieten sich mehrere Möglichkeiten an. Zum einen können von einem Anschlusspunkt aus, mehrere Stromkabel zu den jeweiligen Komponenten geführt werden, welche somit einzeln angeschlossen werden können. Eine Abwandlung hiervon stellt die Verlegung von Kabeln zu den nächsten Steckdosen oder Stromquellen dar, sodass die gesamte Kabellänge reduziert wird, die Anzahl der Anschlusspunkte sich jedoch erhöht.
 Eine andere Möglichkeit würde eine Stromversorgung über POE darstellen. Hierbei können verschiedene Kombinationen aus POE fähigen Geräten (z.B. Switch oder Router) und oder POE Injektoren bzw. Splittern eingesetzt werden, welche die Stromversorgung über das vorhandene Netzwerkkabel vornehmen, wodurch (unter Erhöhung der anfallenden Kosten für Geräte) auf weitere Verkabelung verzichtet werden kann.
 
