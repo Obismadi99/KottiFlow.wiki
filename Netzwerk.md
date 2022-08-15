@@ -29,7 +29,7 @@ Beispielhafte Hardware, die für eine prototypische Realisierung erforderlich is
 
 ***
 
-Realisierung der Netzwerkes
+## Realisierung der Netzwerkes
 
 Hardwareseitig:
 Ziel des Netzwerkes ist es eine kabelgebundene Verbindung zwischen allen Mitgliedern unter Verwendung von mindestens Fast Ethernet (entsprechend IEEE 802.3u) zu realisieren, sodass IP-Verbindungen zur Kommunikation verwendet werden können.
