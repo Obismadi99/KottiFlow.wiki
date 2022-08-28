@@ -47,7 +47,7 @@ Mit dem ESP8266MOD soll ein Ampelsimulator realisiert werden. Der ESP-Server sen
 Am oberen Bildschirmrand den Reiter öffnen, der zu den Voreinstellungen(Preferences) führt. Je nach Arduinoversion variiert der Weg möglicherweise etwas.
 Diesen Link wie im Bild unten gezeigt einfügen. http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
-<img align="center" width="60%" src="Images/wemos1.jpg">
+<img align="center" width="60%" src="LED_Matrix/Images/Mah1.png">
 
 -----
 
