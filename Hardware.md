@@ -79,6 +79,12 @@ https://sparks.gogo.co.nz/ch340.html
 
 ## Esp Server Ampelsimulator
 
+Nun müssen die Signale gesendet werden, leider hat es nicht geklappt die Boolean (red, orange und green) mit dem Server zu senden. Es wurde versucht die Boolean Werte mit server.send(,,) zu senden aber wurde sehr viel Fehlermeldungen angezeigt, z,b.: 
+
+```
+no matching function for call to 'esp8266webserver::ESP8266WebServerTemplate<WiFiServer>::send(bool&, const char [5], bool&)' 
+```
+
 ```
 void loop(void) {
   server.handleClient();
