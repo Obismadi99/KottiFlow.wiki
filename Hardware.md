@@ -47,9 +47,39 @@ Mit dem ESP8266MOD soll ein Ampelsimulator realisiert werden. Der ESP-Server sen
 Am oberen Bildschirmrand den Reiter öffnen, der zu den Voreinstellungen(Preferences) führt. Je nach Arduinoversion variiert der Weg möglicherweise etwas.
 Diesen Link wie im Bild unten gezeigt einfügen. http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
-<img align="center" width="60%" src="LED_Matrix/Images/Mah1.png">
+
+<img width="384" alt="Screenshot 2022-08-13 at 16 12 33" src="https://sparks.gogo.co.nz/ch340.html">
+
 
 -----
+## Boardmanager 
+
+Am oberen Bildschirmrand nach dem Boardmanager suchen und ESP8266 installieren
+
+<img align="center" width="60%" src="Images/wemos3.jpg">
+
+-----
+
+## Board auswählen
+
+<img align="center" width="60%" src="Images/wemos2.jpg">
+
+-----
+
+## Treibertest
+
+1. Mikrocontroller mit PC verkabeln
+2. Am oberen Bildschirmrand den Reiter "Werkzeuge" --> "Port" öffnen
+3. Verändern sich die Einträge in der angezeigten Portliste, wenn man das Kabel rauszieht?
+
+Ja: Gratulation der Treiber ist schon vorinstalliert
+
+Nein: Mit einem anderen USB Kabel testen. Ist das verwendete USB Kabel ein Datenkabel oder nur ein Ladekabel? Wenn es ein Datenkabel ist hilft die Treiberinstallation. 
+
+## Treiberinstallation
+
+
+
 
 
 
