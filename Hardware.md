@@ -37,6 +37,8 @@ Das 5V Kabel in die HAT stecken. Dadurch wird die grüne LED eingeschaltet, aber
 <br>
 <img width="384" alt="Screenshot 2022-08-13 at 16 12 33" src="https://user-images.githubusercontent.com/107621070/184497971-6d969c2f-9364-4eb2-a786-e391f06e5f8e.png">
 
+Ampelsteuersignalgeber
 
+Mit dem ESP8266MOD soll einen Ampelsimulatorder implementiert werden. Der ESP Server rot, gelb und grün Signal an raspi client über opensoundcontrol (UDP) senden
 <br><br><br>
 Obi
