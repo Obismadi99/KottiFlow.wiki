@@ -78,8 +78,7 @@ Nein: Mit einem anderen USB Kabel testen. Ist das verwendete USB Kabel ein Daten
 https://sparks.gogo.co.nz/ch340.html
 
 ## Esp Server Ampelsimulator
-
-Nun müssen die Signale gesendet werden, leider hat es nicht geklappt die Boolean (red, orange und green) mit dem Server zu senden. Es wurde versucht die Boolean Werte mit server.send(,,) zu senden aber wurde sehr viel Fehlermeldungen angezeigt, z,b.: 
+Jetzt müssen die Signale gesendet werden, leider hat das Senden der Boolean (rot, orange und grün) mit dem ESP Server nicht funktioniert. Es wurde versucht, die booleschen Werte mit server.send(,,) zu senden, aber wurden sehr viel Fehlermeldungen angezeigt,,
 
 ```
 no matching function for call to 'esp8266webserver::ESP8266WebServerTemplate<WiFiServer>::send(bool&, const char [5], bool&)' 
