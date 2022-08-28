@@ -77,7 +77,40 @@ Nein: Mit einem anderen USB Kabel testen. Ist das verwendete USB Kabel ein Daten
 
 https://sparks.gogo.co.nz/ch340.html
 
+## Esp Server Ampelsimulator
 
+void loop(void) {
+  server.handleClient();
+  bool red = true;
+  bool orange = false;
+  bool green = false;
+  // TODO
+  // The three signals have to be sent
+  
+  delay(1000);
+  red = false;
+  orange = true;
+  green = false;
+  // TODO
+  // The three signals have to be sent
+  
+  delay(300);
+  red = false;
+  orange = false;
+  green = true;
+  // TODO
+  // The three signals have to be sent
+  
+  delay(1000);
+  red = false;
+  orange = true;
+  green = false;
+  // TODO
+  // The three signals have to be sent
+  
+  delay(300);
+  
+}
 
 <br><br><br>
-Obi
+Mahmoud
