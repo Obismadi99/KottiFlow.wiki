@@ -40,16 +40,13 @@ Das 5V Kabel in die HAT stecken. Dadurch wird die grüne LED eingeschaltet, aber
 ## Ampelsteuersignalgeber
 
 Mit dem ESP8266MOD soll ein Ampelsimulator realisiert werden. Der ESP-Server sendet rote, gelbe und grüne Signale an den Raspi-Client über opensoundcontrol (UDP).
-# Wemos D1 Mini mit dem Computer verbinden
 
-## Voreinstellungen (Preferences)
+### Voreinstellungen (Preferences)
 
 Am oberen Bildschirmrand den Reiter öffnen, der zu den Voreinstellungen(Preferences) führt. Je nach Arduinoversion variiert der Weg möglicherweise etwas.
 Diesen Link wie im Bild unten gezeigt einfügen. http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
-
-<img width="384" alt="Screenshot 2022-08-13 at 16 12 33" src="https://sparks.gogo.co.nz/ch340.html">
-
+<img width="384" alt="Screenshot 2022-08-13 at 16 12 33" src="https://raw.githubusercontent.com/Sarapedia/werkstatt/master/Mikrocontroller_einrichten/Images/wemos1.jpg">
 
 -----
 ## Boardmanager 
