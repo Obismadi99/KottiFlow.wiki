@@ -73,10 +73,9 @@ Ja: Gratulation der Treiber ist schon vorinstalliert
 
 Nein: Mit einem anderen USB Kabel testen. Ist das verwendete USB Kabel ein Datenkabel oder nur ein Ladekabel? Wenn es ein Datenkabel ist hilft die Treiberinstallation. 
 
-## Treiberinstallation
+### Treiberinstallation
 
-
-
+https://sparks.gogo.co.nz/ch340.html
 
 
 
