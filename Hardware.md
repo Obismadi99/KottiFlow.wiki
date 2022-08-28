@@ -49,18 +49,18 @@ Diesen Link wie im Bild unten gezeigt einfügen. http://arduino.esp8266.com/stab
 <img width="384" alt="Screenshot 2022-08-13 at 16 12 33" src="https://raw.githubusercontent.com/Sarapedia/werkstatt/master/Mikrocontroller_einrichten/Images/wemos1.jpg">
 
 -----
-## Boardmanager 
+### Boardmanager 
 
 Am oberen Bildschirmrand nach dem Boardmanager suchen und ESP8266 installieren
 
-<img align="center" width="60%" src="Images/wemos3.jpg">
+<img width="384" alt="Screenshot 2022-08-13 at 16 12 33" src="https://raw.githubusercontent.com/Sarapedia/werkstatt/master/Mikrocontroller_einrichten/Images/wemos3.jpg">
 
 -----
 
-## Board auswählen
+### Board auswählen
 
-<img align="center" width="60%" src="Images/wemos2.jpg">
 
+<img width="384" alt="Screenshot 2022-08-13 at 16 12 33" src="https://raw.githubusercontent.com/Sarapedia/werkstatt/master/Mikrocontroller_einrichten/Images/wemos2.jpg">
 -----
 
 ## Treibertest
