@@ -74,7 +74,6 @@ Um eine Stromversorgung aller Netzwerkkomponenten sowie der LED-Matrizen zu real
 
 Eine andere Möglichkeit würde eine Stromversorgung über POE darstellen. Hierbei können verschiedene Kombinationen aus POE fähigen Geräten (z.B. Switch oder Router) und oder POE Injektoren bzw. Splittern eingesetzt werden, welche die Stromversorgung über das vorhandene Netzwerkkabel vornehmen, wodurch (unter Erhöhung der anfallenden Kosten für Geräte) auf weitere Verkabelung verzichtet werden kann.
 
+# Weiteres Projekt
 
-
-
-
+Im Sommersemester 2022 wurden von der HTW Berlin das Thema der Netzwerkinfrastruktur weiterführend bearbeitet. Das Repo findet sich [hier](https://github.com/martlemoree/netzwerkis).
